@@ -6,7 +6,7 @@
   "tagline": "Read-Only GEDCOM Comparison & Tree Audit Toolkit",
   "siteUrl": "https://lineagediff.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_VmnhSlBY7o24Cpgy0kf3w",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1720,5 +1720,7 @@
   "guides": [
     "gedcom-two-file-comparison-audit",
     "census-birth-year-genealogy-check"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
