@@ -1,0 +1,36 @@
+{
+  "slug": "lineagediff",
+  "siteId": "G10-lineagediff",
+  "brandName": "LineageDiff",
+  "tagline": "Read-Only GEDCOM Comparison & Tree Audit Toolkit",
+  "niche": "Genealogists comparing family files before merging",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/lineagediff",
+  "ga4MeasurementId": "",
+  "productName": "GEDCOM Two-File Read-Only Comparison Tool",
+  "productShortName": "GEDCOM Comparison Tool",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_VmnhSlBY7o24Cpgy0kf3w",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "editorial-warm",
+  "heroImage": "/images/lineagediff-hero.jpg",
+  "guideSlugs": [
+    "gedcom-two-file-comparison-audit",
+    "census-birth-year-genealogy-check"
+  ],
+  "tools": [
+    "/tools/census-birth-year-checker/",
+    "/tools/cousin-relationship-calculator/",
+    "/tools/merge-duplicate-risk-scorer/",
+    "/tools/ahnentafel-generator/"
+  ],
+  "theme": {
+    "bg": "#FAF8F3",
+    "surface": "#FFFFFF",
+    "ink": "#292524",
+    "accent": "#166534",
+    "accent_soft": "#DCFCE7",
+    "secondary": "#92400E"
+  }
+}

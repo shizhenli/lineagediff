@@ -1,0 +1,1724 @@
+{
+  "slug": "lineagediff",
+  "siteId": "G10-lineagediff",
+  "brandName": "LineageDiff",
+  "designVariant": "editorial-warm",
+  "tagline": "Read-Only GEDCOM Comparison & Tree Audit Toolkit",
+  "siteUrl": "https://lineagediff.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_VmnhSlBY7o24Cpgy0kf3w",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "GEDCOM Two-File Read-Only Comparison Tool",
+  "productShortName": "GEDCOM Comparison Tool",
+  "serviceOnly": false,
+  "niche": "Genealogists comparing family files before merging",
+  "hero": {
+    "eyebrow": "Read-only GEDCOM comparison for careful merges",
+    "titleHtml": "Two GEDCOMs, one careful merge — <em>compare before you commit.</em>",
+    "lead": "LineageDiff audits two family files side by side without touching either original: people only in one file, conflicting dates, duplicate candidates and a merge worksheet you can review before anything changes.",
+    "primaryCta": "Try the free duplicate-risk scorer",
+    "secondaryCta": "Get the $19 GEDCOM audit kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Original files stay read-only",
+      "Workbook works offline"
+    ],
+    "chip": "Made for genealogy researchers and family archivists",
+    "badgeLabel": "Sample two-file audit",
+    "badgeValue": "128",
+    "badgeNote": "differences flagged · 24 duplicate candidates",
+    "heroAlt": "Two family tree files, census notes and a merge audit worksheet on a genealogist's desk"
+  },
+  "seo": {
+    "homeTitle": "GEDCOM Comparison, Duplicate Risk & Genealogy Calculators | LineageDiff",
+    "homeDescription": "Free genealogy calculators for census birth-year checks, cousin relationships, duplicate merge risk and Ahnentafel numbers — plus a $19 read-only GEDCOM comparison kit.",
+    "proKitTitle": "LineageDiff GEDCOM Two-File Read-Only Comparison Tool — $19 Offline Kit",
+    "proKitDescription": "Compare two GEDCOM files before merging. Four linked worksheets for file summary, person matches, duplicate risk and merge audit — with your original files left untouched. One-time $19.",
+    "guidesTitle": "GEDCOM Comparison & Genealogy Audit Guides | LineageDiff",
+    "guidesDescription": "Practical guides for genealogists: compare two GEDCOM files before merging, resolve census birth-year conflicts and build a reviewable merge audit."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to merge family trees",
+    "title": "From “I think these are the same person” to a reviewed merge decision.",
+    "lead": "Merging two family files is easy to do and hard to undo. LineageDiff gives you a read-only comparison first: what each file knows, where the facts disagree, which people look like duplicates and what evidence is missing — so the merge is a decision, not a gamble.",
+    "beforeTag": "Before LineageDiff",
+    "beforeTitle": "Merged on a hunch, cleaned up later.",
+    "beforeLead": "Two researchers exchange GEDCOMs, one imports the other and the combined file quietly absorbs duplicate people, conflicting birth years and unsourced relationships.",
+    "beforeItems": [
+      "No count of people, families and sources in either file before merging.",
+      "Duplicate people accepted because the names and birth years looked close enough.",
+      "Census ages that do not line up with recorded birth years, discovered years later.",
+      "No audit trail of which facts came from which file."
+    ],
+    "afterTag": "With LineageDiff",
+    "afterTitle": "Compared, scored, documented.",
+    "afterLead": "You load both files into one workbook, review the differences by person, score the duplicate candidates and record every merge decision before the combined file is created.",
+    "afterItems": [
+      "A file summary that shows what each GEDCOM contains before any merge.",
+      "A person-match view with dates, places, parents and sources side by side.",
+      "A duplicate-risk score for every candidate pair, with conflicts called out.",
+      "A merge audit log that records what was accepted, rejected or left for evidence."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "GEDCOM Two-File Comparison Workbook",
+        "description": "Four linked worksheets: File Summary, Match & Difference, Duplicate Risk and Merge Audit.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Person Match Starter",
+        "description": "Editable comparison rows for names, birth, death, parents, spouses and sources from both files.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Pre-Merge Review Checklist",
+        "description": "A print-ready checklist for comparing names, dates, places, relationships and source quality.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Genealogy Formula Card",
+        "description": "A one-page reference for census birth-year math, cousin degree, Ahnentafel numbers and duplicate scoring.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the comparison workbook before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the GEDCOM Two-File Read-Only Comparison Tool — built to be reviewed before either family file is changed.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "Two files, one reviewable merge trail.",
+    "sideLead": "Start with the file summary, compare people side by side, score the duplicate candidates and record the decision before importing anything.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a person match starter CSV, a pre-merge review checklist and a one-page genealogy formula card.",
+    "imageAlt": "Illustrated preview of the LineageDiff GEDCOM comparison workbook with four tabs",
+    "tabs": [
+      {
+        "key": "summary",
+        "label": "File Summary",
+        "sheetTitle": "File_Summary.xlsx · Smith_2026.ged vs Cousins_Upload.ged",
+        "columns": [
+          "Record",
+          "File A",
+          "File B",
+          "Only A",
+          "Only B"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Individuals",
+            "1,842",
+            "1,915",
+            "128",
+            "201"
+          ],
+          [
+            "Families",
+            "612",
+            "641",
+            "18",
+            "47"
+          ],
+          [
+            "Sources",
+            "304",
+            "188",
+            "162",
+            "46"
+          ],
+          [
+            "Places",
+            "96",
+            "74",
+            "31",
+            "9"
+          ]
+        ],
+        "highlight": [
+          "Compared",
+          "1,842",
+          "1,915",
+          "128",
+          "201"
+        ],
+        "footer": "Record counts are read from each file before any merge; both originals stay untouched.",
+        "pill": "128 people only in File A"
+      },
+      {
+        "key": "match",
+        "label": "Match & Difference",
+        "sheetTitle": "Match_Difference.xlsx · Candidate pair #014",
+        "columns": [
+          "Field",
+          "File A",
+          "File B",
+          "Match",
+          "Note"
+        ],
+        "numericCols": [
+          3
+        ],
+        "rows": [
+          [
+            "Name",
+            "Mary Elizabeth Smith",
+            "Mary E. Smith",
+            "Close",
+            "Middle name shortened"
+          ],
+          [
+            "Birth",
+            "14 Mar 1866 · Ohio",
+            "Mar 1866 · Ohio",
+            "Partial",
+            "Day missing in File B"
+          ],
+          [
+            "Death",
+            "02 Jan 1948 · Iowa",
+            "1948 · Iowa",
+            "Partial",
+            "Day and month missing"
+          ],
+          [
+            "Parents",
+            "John Smith + Anna Reed",
+            "John Smith + Anna Reed",
+            "Yes",
+            "Both files agree"
+          ]
+        ],
+        "highlight": [
+          "Pair #014",
+          "4 fields",
+          "—",
+          "2 partial",
+          "Review"
+        ],
+        "footer": "Matched fields use a normalized comparison; partial matches stay flagged for a human decision.",
+        "pill": "2 partial matches"
+      },
+      {
+        "key": "duplicates",
+        "label": "Duplicate Risk",
+        "sheetTitle": "Duplicate_Risk.xlsx · 24 candidate pairs",
+        "columns": [
+          "Pair",
+          "Name score",
+          "Facts match",
+          "Conflicts",
+          "Risk"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "#014",
+            "92",
+            "3 of 4",
+            "1",
+            "24%"
+          ],
+          [
+            "#015",
+            "88",
+            "2 of 4",
+            "2",
+            "42%"
+          ],
+          [
+            "#016",
+            "96",
+            "4 of 4",
+            "0",
+            "12%"
+          ],
+          [
+            "#017",
+            "74",
+            "1 of 4",
+            "3",
+            "68%"
+          ]
+        ],
+        "highlight": [
+          "24 pairs",
+          "—",
+          "—",
+          "—",
+          "6 need evidence"
+        ],
+        "footer": "Risk is 100 minus the weighted match confidence; conflicts reduce confidence before the score is shown.",
+        "pill": "6 pairs need evidence"
+      },
+      {
+        "key": "audit",
+        "label": "Merge Audit",
+        "sheetTitle": "Merge_Audit.xlsx · Review log · 22 Dec 2026",
+        "columns": [
+          "Pair",
+          "Decision",
+          "Source kept",
+          "Reviewer",
+          "Evidence"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "#014",
+            "Accept",
+            "File A",
+            "R. Chen",
+            "Census + death certificate"
+          ],
+          [
+            "#015",
+            "Hold",
+            "Both",
+            "R. Chen",
+            "Birth place conflict"
+          ],
+          [
+            "#016",
+            "Accept",
+            "File B",
+            "M. Ortiz",
+            "Marriage record"
+          ],
+          [
+            "#017",
+            "Reject",
+            "File A",
+            "R. Chen",
+            "Different parents"
+          ]
+        ],
+        "highlight": [
+          "Audit",
+          "22 pairs",
+          "2 accepted",
+          "1 hold",
+          "1 rejected"
+        ],
+        "footer": "Every decision records the reviewer, the evidence and which file supplied the surviving fact.",
+        "pill": "22 decisions logged"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Does LineageDiff modify or upload my GEDCOM files?",
+      "a": "No. The tool is designed around a read-only comparison: your original GEDCOM files stay untouched, and the workbook is an offline .xlsx file you fill in on your own computer. Nothing is uploaded to a server."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-tree charges or renewals. The free calculators stay free, and the workbooks are yours to keep and use offline."
+    },
+    {
+      "q": "Will it open GEDCOM files automatically?",
+      "a": "The pack is an audit workbook, not a GEDCOM parser. You export the comparison rows from your genealogy software or transcribe the fields you need, then use the linked worksheets to compare, score and log decisions. The starter CSV shows the columns to collect."
+    },
+    {
+      "q": "Can I use it for a one-name study or a DNA cousin project?",
+      "a": "Yes. The match and duplicate-risk tabs work for any set of candidate people, and the merge audit log is useful when several researchers contribute branches. The Ahnentafel and cousin tools help check relationships before you accept a match."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to structure your comparison rows, email support and we will help you get the workbook running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A more careful merge.",
+    "lead": "Start with the free calculators. When you are ready to compare two family files without losing your place, the audit kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "LineageDiff GEDCOM Two-File Read-Only Comparison Tool",
+    "cardTitle": "Compare two family files before you merge them.",
+    "cardLead": "A complete offline audit kit for genealogists: file summary, person matches, duplicate risk and a merge decision log.",
+    "note": "No subscription. No per-tree fees. Works offline.",
+    "features": [
+      "4-tab GEDCOM comparison workbook (.xlsx)",
+      "Person match starter (.csv) with side-by-side field columns",
+      "Pre-merge review checklist for names, dates, places and sources",
+      "Duplicate-risk scorer with weighted facts and conflict penalties",
+      "Print-ready checklist + one-page genealogy formula card (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Audit Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the workbook does not fit your research workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "GEDCOM Comparison Tool",
+    "heroEyebrow": "LineageDiff GEDCOM Two-File Read-Only Comparison Tool",
+    "heroTitle": "Merge two family files with a review trail, not a hope.",
+    "heroLead": "Stop importing a cousin's GEDCOM and cleaning up duplicates for a month. Get one offline workbook that summarizes both files, compares people side by side, scores duplicate candidates and records every merge decision.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-tree charges. 14-day money-back guarantee.",
+    "cta": "Get the Audit Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a file summary, a person match view, a duplicate-risk scorer and a merge audit log that preserves the evidence.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from two files to a reviewed merge.",
+    "stepsLead": "Export the people, families and sources you want to compare, then work through the candidate pairs in a consistent order and record each decision.",
+    "steps": [
+      {
+        "title": "Summarize both files",
+        "description": "Record how many people, families, sources and places each file contains. This is the baseline for what the merge will add or remove."
+      },
+      {
+        "title": "Compare candidate people side by side",
+        "description": "Enter names, dates, places, parents, spouses and source counts for each candidate pair. Partial matches stay flagged instead of silently accepted."
+      },
+      {
+        "title": "Score duplicates and log the decision",
+        "description": "Use the duplicate-risk score to prioritize review, then record accept, hold or reject with the sources that support the decision."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 audit kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them before any import.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators check one fact. The kit runs the merge review.",
+    "compareLead": "The free web calculators stay free. The kit is for genealogists who want a repeatable, offline record that shows what was compared and why a merge was accepted or held.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "File summary",
+        "Not included",
+        "File Summary tab with people, families, sources and places for both files"
+      ],
+      [
+        "Person match review",
+        "Not included",
+        "Match & Difference tab for names, dates, places, parents, spouses and sources"
+      ],
+      [
+        "Duplicate risk",
+        "Score one candidate pair",
+        "Duplicate Risk tab with weighted confidence, conflict count and ranked pairs"
+      ],
+      [
+        "Census birth-year check",
+        "Check one census age against one birth year",
+        "Match & Difference tab for census-year checks across people"
+      ],
+      [
+        "Relationship checks",
+        "Calculate one cousin degree or Ahnentafel number",
+        "Match & Difference tab for relationship and ancestor-number notes"
+      ],
+      [
+        "Merge audit trail",
+        "Not included",
+        "Merge Audit tab with decision, source kept, reviewer and evidence"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Kit questions",
+    "faqTitle": "A few things genealogists ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The starter is a plain .csv, and the checklist and formula card are PDFs. No macros or add-ins are required."
+      },
+      {
+        "q": "Does the kit read GEDCOM files directly?",
+        "a": "It is an audit workbook, not a GEDCOM parser. Export or copy the comparison rows from your genealogy software, then use the starter CSV and linked worksheets to compare and score. Keeping the data entry deliberate is part of the read-only review."
+      },
+      {
+        "q": "How is the duplicate-risk score calculated?",
+        "a": "The scorer weights name similarity, birth year, birth place, parents, spouse and source count, then subtracts for conflicting facts. The result is a confidence and risk percentage, not an automatic merge instruction."
+      },
+      {
+        "q": "Can I use it with DNA match research?",
+        "a": "Yes. Use the match view to compare candidate people and the cousin calculator to sanity-check the expected relationship. The merge audit log keeps the evidence trail when several cousins contribute branches."
+      },
+      {
+        "q": "Does the kit keep my originals unchanged?",
+        "a": "Yes. The workflow is read-only: both original GEDCOM files stay as they are, and the workbook records what was compared and which facts came from which file. You decide what to import after the review."
+      }
+    ],
+    "buyTitle": "Get the LineageDiff GEDCOM Two-File Read-Only Comparison Tool",
+    "buyLead": "Everything you need to compare two family files, score duplicate candidates and document the merge — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab file summary, match, duplicate and audit workbook (.xlsx)",
+      "Person match starter (.csv) plus two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "census-birth-year-checker",
+      "name": "Census Age & Birth-Year Consistency Checker",
+      "navLabel": "Census Birth-Year Checker",
+      "navHint": "Age, census and birth year",
+      "cardTitle": "Census Age & Birth-Year Consistency Checker",
+      "cardDescription": "Check whether a census age implies the recorded birth year, including the birthday-not-yet-passed adjustment.",
+      "cardCta": "Check a census row",
+      "icon": "calendar",
+      "seoTitle": "Census Age & Birth-Year Consistency Calculator (Free) | LineageDiff",
+      "seoDescription": "Free genealogy calculator: compare census year and age with a recorded birth year, adjust for a birthday not yet passed, and see the year delta and consistency score.",
+      "eyebrow": "Free genealogy tool",
+      "heroTitle": "Census Age & Birth-Year Consistency Checker",
+      "heroLead": "Turn a census age into an implied birth year and see whether the record agrees with your tree.",
+      "metaPills": [
+        "No sign-up",
+        "Birthday adjustment",
+        "Works on mobile"
+      ],
+      "intro": "Census ages are not always exact, but they should imply a birth year within a year or two of the recorded date. This checker applies the birthday adjustment, calculates the implied birth year, compares it with the recorded year and scores the consistency so you can decide whether to keep the record or look for another source.",
+      "formulaTitle": "How the census check is built",
+      "formulaLead": "The census date matters: if the birthday had not yet occurred, the implied birth year is one year earlier than a simple subtraction suggests.",
+      "formulas": [
+        {
+          "label": "Birthday adjustment",
+          "code": "0 if birthday had passed, otherwise 1",
+          "note": "Census ages are usually reported as of the census date, not the end of the year."
+        },
+        {
+          "label": "Implied birth year",
+          "code": "Census year − Census age − Birthday adjustment",
+          "note": "For an 1800 census and age 34 with a birthday still to come, the implied year is 1765."
+        },
+        {
+          "label": "Year delta",
+          "code": "Implied birth year − Recorded birth year",
+          "note": "A positive delta means the census implies a later birth than the tree records."
+        },
+        {
+          "label": "Consistency score",
+          "code": "Max(0, 100 − |Year delta| × 25)",
+          "note": "The score is a quick visual aid; the tolerance setting decides whether the row is acceptable."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Census year",
+            "Year of the enumeration",
+            "1900"
+          ],
+          [
+            "Age at census",
+            "Reported age",
+            "34"
+          ],
+          [
+            "Birthday passed",
+            "Birthday before census date",
+            "Yes"
+          ],
+          [
+            "Birthday adjustment",
+            "0 if passed, 1 if not",
+            "0"
+          ],
+          [
+            "Implied birth year",
+            "1900 − 34 − 0",
+            "1866"
+          ],
+          [
+            "Recorded birth year",
+            "From the family tree",
+            "1866"
+          ],
+          [
+            "Year delta",
+            "1866 − 1866",
+            "0 years"
+          ],
+          [
+            "Absolute delta",
+            "|0|",
+            "0"
+          ],
+          [
+            "Consistency score",
+            "100 − 0 × 25",
+            "100%"
+          ]
+        ]
+      },
+      "howToTitle": "How to check a census age against a birth year",
+      "steps": [
+        "Enter the census year from the top of the schedule, not the year the record was indexed.",
+        "Enter the age exactly as written; do not correct it to match the tree before checking.",
+        "Mark whether the person's birthday had already passed on the census date. If the census month is unknown, note that uncertainty in your research log.",
+        "Enter the recorded birth year from your tree and compare the implied year and delta.",
+        "If the delta is larger than your tolerance, treat the census as a conflict and look for a birth record, obituary or another census before changing the tree."
+      ],
+      "notes": [
+        {
+          "heading": "A one-year gap is often just a birthday",
+          "body": "A census taken in June will show someone born in October as one year younger than a simplistic year subtraction suggests. The birthday adjustment accounts for that. A two- or three-year gap is more likely to be an age misreport, a different person or a birth-year error in the tree."
+        },
+        {
+          "heading": "Census ages are evidence, not a birth certificate",
+          "body": "The informant may not know the exact age, and enumerators sometimes rounded or guessed. Use a consistent tolerance, record the source and keep the conflict visible. One census row should not overwrite three independent sources."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why does the implied birth year change by one year?",
+          "a": "If the person's birthday had not occurred when the census was taken, subtracting the reported age from the census year gives a year one later than the true birth year. The birthday adjustment subtracts that extra year."
+        },
+        {
+          "q": "What if the census does not list a month?",
+          "a": "You often cannot know whether the birthday had passed. Run the check both ways and note the range. A one-year uncertainty is normal for census records; use other sources to narrow it."
+        },
+        {
+          "q": "What delta should make me question the record?",
+          "a": "Start with a one-year tolerance for an unknown census month and a zero-year tolerance when the census date and birthday are both known. A delta of three or more years deserves another source before you accept or reject the match."
+        }
+      ],
+      "calc": {
+        "title": "Census Age & Birth-Year Consistency Checker",
+        "subtitle": "Census year, reported age and recorded birth year to a delta and score.",
+        "kicker": "Census check",
+        "note": "Use the census year and age as written. The birthday adjustment handles the common one-year gap.",
+        "presets": [
+          {
+            "key": "census-1900",
+            "label": "1900 census · age 34",
+            "values": {
+              "censusYear": 1900,
+              "ageAtCensus": 34,
+              "recordedBirthYear": 1866,
+              "birthdayOccurred": true,
+              "toleranceYears": 1
+            }
+          },
+          {
+            "key": "birthday-pending",
+            "label": "1880 child · birthday pending",
+            "values": {
+              "censusYear": 1880,
+              "ageAtCensus": 9,
+              "recordedBirthYear": 1871,
+              "birthdayOccurred": false,
+              "toleranceYears": 1
+            }
+          },
+          {
+            "key": "conflict",
+            "label": "Conflict · 4-year gap",
+            "values": {
+              "censusYear": 1920,
+              "ageAtCensus": 48,
+              "recordedBirthYear": 1868,
+              "birthdayOccurred": true,
+              "toleranceYears": 1
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "censusYear",
+            "label": "Census year",
+            "type": "number",
+            "default": 1900,
+            "min": 1700,
+            "max": 2100,
+            "step": 1
+          },
+          {
+            "key": "ageAtCensus",
+            "label": "Age at census",
+            "type": "number",
+            "default": 34,
+            "min": 0,
+            "max": 120,
+            "step": 1,
+            "unit": "yrs"
+          },
+          {
+            "key": "recordedBirthYear",
+            "label": "Recorded birth year",
+            "type": "number",
+            "default": 1866,
+            "min": 1500,
+            "max": 2100,
+            "step": 1
+          },
+          {
+            "key": "birthdayOccurred",
+            "label": "Birthday had passed",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Turn off if the birthday was later in the year than the census date."
+          },
+          {
+            "key": "toleranceYears",
+            "label": "Acceptable year delta",
+            "type": "range",
+            "default": 1,
+            "min": 0,
+            "max": 5,
+            "step": 1,
+            "unit": "yr"
+          }
+        ],
+        "compute": "var year=Math.max(0,Number(v.censusYear));var age=Math.max(0,Number(v.ageAtCensus));var recorded=Math.max(0,Number(v.recordedBirthYear));var offset=v.birthdayOccurred?0:1;var implied=year-age-offset;var delta=implied-recorded;var absDelta=Math.abs(delta);var tolerance=Math.max(0,Number(v.toleranceYears));var score=Math.max(0,100-absDelta*25);var consistent=absDelta<=tolerance;return {impliedBirthYear:implied,yearDelta:delta,consistencyScore:score,censusAge:age,absoluteDelta:absDelta,birthdayOffset:offset,toleranceYears:tolerance,consistent:consistent?1:0};",
+        "results": [
+          {
+            "key": "impliedBirthYear",
+            "label": "Implied birth year",
+            "format": "integer",
+            "sub": "After the birthday adjustment"
+          },
+          {
+            "key": "yearDelta",
+            "label": "Year delta",
+            "format": "integer",
+            "sub": "Implied minus recorded birth year"
+          },
+          {
+            "key": "consistencyScore",
+            "label": "Consistency score",
+            "format": "percent",
+            "digits": 0,
+            "sub": "100 minus 25 points per year of gap"
+          },
+          {
+            "key": "censusAge",
+            "label": "Census age",
+            "format": "integer",
+            "sub": "As reported on the schedule"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "impliedBirthYear",
+            "label": "Implied birth year",
+            "format": "integer"
+          },
+          {
+            "key": "yearDelta",
+            "label": "Year delta",
+            "format": "integer"
+          },
+          {
+            "key": "absoluteDelta",
+            "label": "Absolute delta",
+            "format": "integer"
+          },
+          {
+            "key": "birthdayOffset",
+            "label": "Birthday adjustment",
+            "format": "integer"
+          },
+          {
+            "key": "toleranceYears",
+            "label": "Tolerance",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.absoluteDelta > v.toleranceYears",
+            "level": "warn",
+            "text": "The census implies a different birth year than the tree. Look for a birth record or another census before changing the date."
+          },
+          {
+            "when": "m.yearDelta === 0",
+            "level": "ok",
+            "text": "The census age and recorded birth year agree exactly. Note the census date and informant quality in your research log."
+          },
+          {
+            "when": "v.birthdayOccurred === false",
+            "level": "info",
+            "text": "The birthday adjustment adds one year because the birthday had not passed on the census date. Test both settings if the month is uncertain."
+          },
+          {
+            "when": "m.consistencyScore >= 75",
+            "level": "ok",
+            "text": "The row is consistent within a small margin. Keep the source citation with the person."
+          }
+        ],
+        "copy": {
+          "title": "LINEAGEDIFF — CENSUS BIRTH-YEAR CHECK",
+          "lines": [
+            "Census: {censusYear} · age: {ageAtCensus} · birthday had passed: {birthdayOccurred}",
+            "Implied birth year: {impliedBirthYear} · recorded: {recordedBirthYear}",
+            "Year delta: {yearDelta} · consistency score: {consistencyScore}%",
+            "Tolerance: {toleranceYears} years · birthday adjustment: {birthdayOffset}"
+          ],
+          "footer": "Keep the census citation and note whether the month was known when interpreting the delta."
+        }
+      }
+    },
+    {
+      "slug": "cousin-relationship-calculator",
+      "name": "Cousin Degree & Removal Calculator",
+      "navLabel": "Cousin Relationship Calculator",
+      "navHint": "Degree, removal and shared DNA",
+      "cardTitle": "Cousin Degree & Removal Calculator",
+      "cardDescription": "Work out cousin degree, removed generations and expected shared DNA from generations to the common ancestor.",
+      "cardCta": "Name the relationship",
+      "icon": "users",
+      "seoTitle": "Cousin Degree & Removal Calculator (Free) | LineageDiff",
+      "seoDescription": "Free cousin relationship calculator: enter generations from each person to the common ancestor to get cousin degree, times removed and expected shared DNA percentage.",
+      "eyebrow": "Free relationship tool",
+      "heroTitle": "Cousin Degree & Removal Calculator",
+      "heroLead": "Turn two generation counts into the right cousin label and a realistic shared-DNA expectation.",
+      "metaPills": [
+        "No sign-up",
+        "Degree + removal",
+        "Works on mobile"
+      ],
+      "intro": "Cousin relationships are easy to mix up once the generations stop lining up. This calculator takes how many generations each person is from the common ancestor, then returns the cousin degree, how many times removed, the generation level and a rough expected shared-DNA percentage.",
+      "formulaTitle": "How the cousin relationship is calculated",
+      "formulaLead": "Count back from each person to the shared ancestor. The smaller count sets the cousin degree; the difference gives the removals.",
+      "formulas": [
+        {
+          "label": "Generations from common ancestor",
+          "code": "Person → parent → grandparent → shared ancestor",
+          "note": "Siblings both count 1 generation; first cousins both count 2."
+        },
+        {
+          "label": "Cousin degree",
+          "code": "Minimum(generations A, generations B) − 1",
+          "note": "Degree 0 is the sibling line; degree 1 is first cousins."
+        },
+        {
+          "label": "Times removed",
+          "code": "|Generations A − Generations B|",
+          "note": "Each generation of difference adds one removal."
+        },
+        {
+          "label": "Expected shared DNA",
+          "code": "100 ÷ 2^(Generations A + Generations B − 1)",
+          "note": "A rough average; real shared DNA varies widely, especially for distant cousins."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Generations for person A",
+            "A to common ancestor",
+            "2"
+          ],
+          [
+            "Generations for person B",
+            "B to common ancestor",
+            "2"
+          ],
+          [
+            "Cousin degree",
+            "MIN(2, 2) − 1",
+            "1 (first cousin)"
+          ],
+          [
+            "Times removed",
+            "|2 − 2|",
+            "0"
+          ],
+          [
+            "Expected shared DNA",
+            "100 ÷ 2^(2 + 2 − 1)",
+            "12.5%"
+          ],
+          [
+            "Once removed example",
+            "A=2, B=3",
+            "First cousin once removed"
+          ],
+          [
+            "Degree check",
+            "MIN(2, 3) − 1",
+            "1"
+          ],
+          [
+            "Removed check",
+            "|2 − 3|",
+            "1"
+          ]
+        ]
+      },
+      "howToTitle": "How to count generations to a common ancestor",
+      "steps": [
+        "Identify the most recent common ancestor shared by both people; use one person or one couple consistently.",
+        "Count generations from each person to that ancestor: parent is 1, grandparent is 2, great-grandparent is 3.",
+        "If both people count 2, they are first cousins. If one counts 2 and the other 3, they are first cousins once removed.",
+        "Enter both counts and check the degree and removal. Use the expected shared-DNA figure only as a loose sanity check.",
+        "Write the relationship in your notes with the common ancestor's name so future researchers can verify the path."
+      ],
+      "notes": [
+        {
+          "heading": "Removed does not mean distant",
+          "body": "A first cousin once removed is still a close relative: one person is the first cousin of the other's parent. The removal describes a generation offset, not the strength of the connection. Shared DNA can overlap significantly with closer relationships, so treat the expected percentage as a rough guide."
+        },
+        {
+          "heading": "Half relationships change the label",
+          "body": "Half-siblings and half-cousins share one ancestor rather than a couple. The degree math still helps with the generation count, but label the relationship as half or note the shared ancestor. DNA expectations for half relationships are roughly half of the full relationship."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What does once removed mean?",
+          "a": "It means the two people are one generation apart from each other relative to their common ancestor. A first cousin once removed is the first cousin of one person's parent, or the child of one's first cousin."
+        },
+        {
+          "q": "Is expected shared DNA exact?",
+          "a": "No. The percentage is a rough average. Actual shared DNA varies widely because of recombination and family structure. Use it as a sanity check, not proof of a relationship."
+        },
+        {
+          "q": "How do I count generations for siblings?",
+          "a": "Both siblings are 1 generation from their shared parent, so the degree is 0 and the removal is 0. The calculator returns degree 0 for the sibling line; label it as sibling rather than zero-degree cousin."
+        }
+      ],
+      "calc": {
+        "title": "Cousin Degree & Removal Calculator",
+        "subtitle": "Two generation counts to degree, removal and expected shared DNA.",
+        "kicker": "Cousin relationship",
+        "note": "Use generations from each person to the same most recent common ancestor. Expected DNA is a rough average.",
+        "presets": [
+          {
+            "key": "first-cousins",
+            "label": "First cousins · 2 and 2",
+            "values": {
+              "generationsFromCommonA": 2,
+              "generationsFromCommonB": 2
+            }
+          },
+          {
+            "key": "second-once",
+            "label": "Second cousin once removed",
+            "values": {
+              "generationsFromCommonA": 3,
+              "generationsFromCommonB": 4
+            }
+          },
+          {
+            "key": "siblings",
+            "label": "Siblings · 1 and 1",
+            "values": {
+              "generationsFromCommonA": 1,
+              "generationsFromCommonB": 1
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "generationsFromCommonA",
+            "label": "Generations for person A",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 12,
+            "step": 1,
+            "hint": "Parent = 1, grandparent = 2, etc."
+          },
+          {
+            "key": "generationsFromCommonB",
+            "label": "Generations for person B",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "compute": "var ga=Math.max(1,Math.round(Number(v.generationsFromCommonA)));var gb=Math.max(1,Math.round(Number(v.generationsFromCommonB)));var degree=Math.max(0,Math.min(ga,gb)-1);var removal=Math.abs(ga-gb);var expected=100/Math.pow(2,ga+gb-1);var generationsBack=Math.min(ga,gb);return {cousinDegree:degree,removal:removal,expectedSharedPct:expected,generationsBack:generationsBack,generationsA:ga,generationsB:gb};",
+        "results": [
+          {
+            "key": "cousinDegree",
+            "label": "Cousin degree",
+            "format": "integer",
+            "sub": "0 = sibling line, 1 = first cousin"
+          },
+          {
+            "key": "removal",
+            "label": "Times removed",
+            "format": "integer",
+            "sub": "Generation gap between the two people"
+          },
+          {
+            "key": "expectedSharedPct",
+            "label": "Expected shared DNA",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Rough average, not a test result"
+          },
+          {
+            "key": "generationsBack",
+            "label": "Generations to ancestor",
+            "format": "integer",
+            "sub": "The shorter of the two paths"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "generationsA",
+            "label": "Person A generations",
+            "format": "integer"
+          },
+          {
+            "key": "generationsB",
+            "label": "Person B generations",
+            "format": "integer"
+          },
+          {
+            "key": "cousinDegree",
+            "label": "Cousin degree",
+            "format": "integer"
+          },
+          {
+            "key": "removal",
+            "label": "Removals",
+            "format": "integer"
+          },
+          {
+            "key": "expectedSharedPct",
+            "label": "Expected shared DNA",
+            "format": "percent",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.cousinDegree === 0 && m.removal === 0",
+            "level": "ok",
+            "text": "This is the sibling line, not a cousin relationship. Both people are one generation from the shared parent."
+          },
+          {
+            "when": "m.cousinDegree === 0 && m.removal > 0",
+            "level": "info",
+            "text": "The sibling line with a generation gap usually describes an aunt, uncle, niece or nephew rather than a cousin."
+          },
+          {
+            "when": "m.removal >= 2",
+            "level": "info",
+            "text": "A removal of two or more means the relationship spans multiple generations. Write the common ancestor's name in your notes."
+          },
+          {
+            "when": "m.expectedSharedPct > 0",
+            "level": "ok",
+            "text": "Use the shared-DNA figure as a rough sanity check only. Real matches vary widely."
+          }
+        ],
+        "copy": {
+          "title": "LINEAGEDIFF — COUSIN RELATIONSHIP",
+          "lines": [
+            "Person A: {generationsFromCommonA} generations from common ancestor · Person B: {generationsFromCommonB}",
+            "Cousin degree: {cousinDegree} · times removed: {removal}",
+            "Shorter path to common ancestor: {generationsBack} generations",
+            "Expected shared DNA: {expectedSharedPct}% (rough average)"
+          ],
+          "footer": "Name the most recent common ancestor in your notes. Shared DNA is a sanity check, not proof."
+        }
+      }
+    },
+    {
+      "slug": "merge-duplicate-risk-scorer",
+      "name": "Pre-Merge Duplicate Person Risk Scorer",
+      "navLabel": "Duplicate Risk Scorer",
+      "navHint": "Match confidence and risk",
+      "cardTitle": "Pre-Merge Duplicate Person Risk Scorer",
+      "cardDescription": "Score two candidate person records from name, birth, place, parents, spouses, sources and conflicts.",
+      "cardCta": "Score a candidate pair",
+      "icon": "scale",
+      "seoTitle": "Pre-Merge Duplicate Person Risk Scorer (Free) | LineageDiff",
+      "seoDescription": "Free genealogy duplicate checker: score two candidate records using name, birth year, birth place, parents, spouse, source count and conflicts to get match confidence and merge risk.",
+      "eyebrow": "Free merge review tool",
+      "heroTitle": "Pre-Merge Duplicate Person Risk Scorer",
+      "heroLead": "Decide whether two records are the same person before the merge hides the evidence.",
+      "metaPills": [
+        "No sign-up",
+        "Weighted facts",
+        "Works on mobile"
+      ],
+      "intro": "A duplicate merge goes wrong when one strong fact is allowed to outweigh several conflicts. This scorer weights name similarity, birth year, birth place, parents, spouse and source count, then subtracts for conflicting facts so the match confidence and merge risk are visible before you commit.",
+      "formulaTitle": "How the duplicate score is built",
+      "formulaLead": "Each fact carries a weight. Conflicts subtract from the total, and a shared record ID adds confidence. The result is a review priority, not an automatic merge.",
+      "formulas": [
+        {
+          "label": "Name points",
+          "code": "Name similarity score × 30%",
+          "note": "A normalized name comparison; nicknames and spelling variants reduce the score."
+        },
+        {
+          "label": "Fact points",
+          "code": "Birth year 20 + Birth place 15 + Parents 20 + Spouse 10",
+          "note": "Each matching fact adds its full weight; missing facts add nothing."
+        },
+        {
+          "label": "Source and ID bonus",
+          "code": "Min(5, sources × 1.5) + Shared ID 10",
+          "note": "More independent sources raise confidence; a shared database ID is strong evidence."
+        },
+        {
+          "label": "Match confidence",
+          "code": "Max(0, Min(100, Points − Conflicts × 8))",
+          "note": "Merge risk is 100 minus match confidence."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Name similarity",
+            "0–100 score",
+            "92"
+          ],
+          [
+            "Name points",
+            "92 × 30%",
+            "27.6"
+          ],
+          [
+            "Birth year match",
+            "20 points",
+            "20"
+          ],
+          [
+            "Birth place match",
+            "15 points",
+            "15"
+          ],
+          [
+            "Parents match",
+            "20 points",
+            "20"
+          ],
+          [
+            "Spouse match",
+            "10 points",
+            "0"
+          ],
+          [
+            "Source bonus",
+            "Min(5, 3 × 1.5)",
+            "4.5"
+          ],
+          [
+            "Conflict penalty",
+            "1 conflict × 8",
+            "−8"
+          ],
+          [
+            "Match confidence",
+            "27.6 + 55 + 4.5 − 8",
+            "79.1%"
+          ]
+        ]
+      },
+      "howToTitle": "How to review a duplicate candidate before merging",
+      "steps": [
+        "Compare the names after normalizing nicknames and spelling variants; enter a name similarity from 0 to 100 rather than a yes or no.",
+        "Check birth year, birth place, parents and spouse against both records. Mark a fact only when both files agree or the difference is clearly explained.",
+        "Count independent sources for the person in both files; more sources raise confidence but do not replace conflicting facts.",
+        "Count the facts that disagree, including a different parent, spouse or birth year. Each conflict lowers the confidence score.",
+        "Use the merge-risk score to decide whether to accept, hold for evidence or reject. Record the decision in the audit log."
+      ],
+      "notes": [
+        {
+          "heading": "One exact name is not a match",
+          "body": "Common names repeat across counties and generations. A name similarity of 100 plus a matching birth year still needs parents, place or a source to distinguish the person from a cousin with the same name. The scorer keeps those facts visible instead of collapsing them into a single yes."
+        },
+        {
+          "heading": "Conflicts deserve a second look",
+          "body": "A different parent or spouse is often a sign of two different people, but it can also be a transcription error or a remarriage. Do not merge a high-conflict pair just because the name is close. Hold the pair, look for the record, and log what evidence would change the decision."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What match confidence should I require before merging?",
+          "a": "Many researchers treat 85% or higher as a strong candidate when the facts are sourced, 70–84% as a hold for more evidence, and below 70% as likely different people. Adjust the threshold to the quality of your sources."
+        },
+        {
+          "q": "Why does a shared record ID add confidence?",
+          "a": "A shared external ID, such as the same Find a Grave memorial or FamilySearch person ID, is direct evidence that both records point to one identity. It still needs review if the attached facts conflict."
+        },
+        {
+          "q": "What counts as a conflict?",
+          "a": "Any fact that cannot both be true for one person: different parents, a different birth year beyond a small transcription gap, two spouses who cannot fit the timeline, or a death before a recorded birth. Count each disputed fact separately."
+        }
+      ],
+      "calc": {
+        "title": "Pre-Merge Duplicate Person Risk Scorer",
+        "subtitle": "Name, facts, sources and conflicts to match confidence and merge risk.",
+        "kicker": "Duplicate review",
+        "note": "Use matched facts only when both records support them. The score prioritizes review; it does not authorize an automatic merge.",
+        "presets": [
+          {
+            "key": "strong-match",
+            "label": "Strong match · 1 conflict",
+            "values": {
+              "nameScore": 92,
+              "birthYearMatch": true,
+              "birthPlaceMatch": true,
+              "parentsMatch": true,
+              "spouseMatch": false,
+              "sourceCount": 3,
+              "conflictCount": 1,
+              "sameRecordId": false
+            }
+          },
+          {
+            "key": "uncertain",
+            "label": "Uncertain · 2 conflicts",
+            "values": {
+              "nameScore": 88,
+              "birthYearMatch": true,
+              "birthPlaceMatch": false,
+              "parentsMatch": false,
+              "spouseMatch": false,
+              "sourceCount": 1,
+              "conflictCount": 2,
+              "sameRecordId": false
+            }
+          },
+          {
+            "key": "shared-id",
+            "label": "Shared ID · likely duplicate",
+            "values": {
+              "nameScore": 96,
+              "birthYearMatch": true,
+              "birthPlaceMatch": true,
+              "parentsMatch": true,
+              "spouseMatch": true,
+              "sourceCount": 4,
+              "conflictCount": 0,
+              "sameRecordId": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "nameScore",
+            "label": "Name similarity",
+            "type": "range",
+            "default": 92,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%",
+            "hint": "Normalize nicknames and spelling variants before scoring"
+          },
+          {
+            "key": "birthYearMatch",
+            "label": "Birth year matches",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "birthPlaceMatch",
+            "label": "Birth place matches",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "parentsMatch",
+            "label": "Parents match",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "spouseMatch",
+            "label": "Spouse matches",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "sourceCount",
+            "label": "Independent sources",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "conflictCount",
+            "label": "Conflicting facts",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "key": "sameRecordId",
+            "label": "Shared record ID",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Both records point to the same external person ID."
+          }
+        ],
+        "compute": "var name=Math.min(100,Math.max(0,Number(v.nameScore)));var namePoints=name*0.30;var factPoints=(v.birthYearMatch?20:0)+(v.birthPlaceMatch?15:0)+(v.parentsMatch?20:0)+(v.spouseMatch?10:0);var sources=Math.max(0,Number(v.sourceCount));var sourceBonus=Math.min(5,sources*1.5);var idBonus=v.sameRecordId?10:0;var conflicts=Math.max(0,Math.round(Number(v.conflictCount)));var penalty=Math.min(30,conflicts*8);var confidence=Math.max(0,Math.min(100,namePoints+factPoints+sourceBonus+idBonus-penalty));var risk=100-confidence;return {matchConfidence:confidence,mergeRisk:risk,conflictCount:conflicts,sourceCount:sources,namePoints:namePoints,factPoints:factPoints,sourceBonus:sourceBonus,idBonus:idBonus,conflictPenalty:penalty};",
+        "results": [
+          {
+            "key": "matchConfidence",
+            "label": "Match confidence",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Weighted facts minus conflict penalty"
+          },
+          {
+            "key": "mergeRisk",
+            "label": "Merge risk",
+            "format": "percent",
+            "digits": 1,
+            "sub": "100 minus match confidence"
+          },
+          {
+            "key": "conflictCount",
+            "label": "Conflicting facts",
+            "format": "integer",
+            "sub": "Facts that cannot both be true"
+          },
+          {
+            "key": "sourceCount",
+            "label": "Independent sources",
+            "format": "integer",
+            "sub": "Sources supporting the candidate pair"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "namePoints",
+            "label": "Name points",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "factPoints",
+            "label": "Fact points",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "sourceBonus",
+            "label": "Source bonus",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "conflictPenalty",
+            "label": "Conflict penalty",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "matchConfidence",
+            "label": "Match confidence",
+            "format": "percent",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.mergeRisk > 40",
+            "level": "warn",
+            "text": "Merge risk is above 40%. Hold the pair and look for a source that resolves the conflicting facts before merging."
+          },
+          {
+            "when": "v.conflictCount >= 2",
+            "level": "warn",
+            "text": "Two or more conflicting facts is a strong signal to pause. Check whether the records describe different people with similar names."
+          },
+          {
+            "when": "m.matchConfidence >= 88",
+            "level": "ok",
+            "text": "This is a strong candidate, but confirm the surviving facts and source citations before accepting the merge."
+          },
+          {
+            "when": "v.sameRecordId",
+            "level": "info",
+            "text": "A shared external record ID is strong evidence. Still check that the attached facts do not contradict each other."
+          }
+        ],
+        "copy": {
+          "title": "LINEAGEDIFF — DUPLICATE RISK SCORE",
+          "lines": [
+            "Name similarity: {nameScore}% · match confidence: {matchConfidence}% · merge risk: {mergeRisk}%",
+            "Facts: birth year {birthYearMatch}, birth place {birthPlaceMatch}, parents {parentsMatch}, spouse {spouseMatch}",
+            "Sources: {sourceCount} · conflicts: {conflictCount} · shared record ID: {sameRecordId}",
+            "Conflict penalty: {conflictPenalty} points"
+          ],
+          "footer": "Treat this as a review priority. Confirm the evidence and record the decision in the merge audit log."
+        }
+      }
+    },
+    {
+      "slug": "ahnentafel-generator",
+      "name": "Ahnentafel Ancestor Number Calculator",
+      "navLabel": "Ahnentafel Number Calculator",
+      "navHint": "Ancestor, father and mother numbers",
+      "cardTitle": "Ahnentafel Ancestor Number Calculator",
+      "cardDescription": "Calculate Ahnentafel numbers for an ancestor, their father and mother, and the generation level from any focus person.",
+      "cardCta": "Number an ancestor",
+      "icon": "hash",
+      "seoTitle": "Ahnentafel Ancestor Number Calculator (Free) | LineageDiff",
+      "seoDescription": "Free Ahnentafel calculator: enter a focus person number, generations back and paternal or maternal line to get the ancestor number, father number, mother number and generation.",
+      "eyebrow": "Free numbering tool",
+      "heroTitle": "Ahnentafel Ancestor Number Calculator",
+      "heroLead": "Find the Ahnentafel number for an ancestor and the parent numbers that follow the same line.",
+      "metaPills": [
+        "No sign-up",
+        "Father + mother numbers",
+        "Works on mobile"
+      ],
+      "intro": "Ahnentafel numbering gives every direct ancestor a unique number: the focus person is 1, their father is 2, mother is 3, and each parent doubles the number. This calculator follows a chosen paternal or maternal path for a set number of generations, then shows the ancestor number, the next father and mother numbers and the generation level.",
+      "formulaTitle": "How the Ahnentafel numbers are built",
+      "formulaLead": "Each generation back doubles the number: father is 2n, mother is 2n + 1. Repeat that step along the chosen line.",
+      "formulas": [
+        {
+          "label": "Father's number",
+          "code": "Person number × 2",
+          "note": "The focus person 1 has father 2 and mother 3."
+        },
+        {
+          "label": "Mother's number",
+          "code": "Person number × 2 + 1",
+          "note": "Every odd number after 1 is a maternal-line ancestor."
+        },
+        {
+          "label": "Ancestor after generations back",
+          "code": "Repeat × 2 (father) or × 2 + 1 (mother) for each step",
+          "note": "The same branch rule is applied at each generation for a direct line."
+        },
+        {
+          "label": "Generation level",
+          "code": "Floor(log2(number)) + 1",
+          "note": "Number 1 is generation 1, 2–3 are generation 2, 4–7 are generation 3."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Focus person",
+            "Starting Ahnentafel number",
+            "1"
+          ],
+          [
+            "Generations back",
+            "Steps to the ancestor",
+            "3"
+          ],
+          [
+            "Branch",
+            "Father or mother at each step",
+            "Father"
+          ],
+          [
+            "Step 1",
+            "1 × 2",
+            "2"
+          ],
+          [
+            "Step 2",
+            "2 × 2",
+            "4"
+          ],
+          [
+            "Step 3",
+            "4 × 2",
+            "8"
+          ],
+          [
+            "Ancestor number",
+            "After 3 steps",
+            "8"
+          ],
+          [
+            "Father number",
+            "8 × 2",
+            "16"
+          ],
+          [
+            "Mother number",
+            "8 × 2 + 1",
+            "17"
+          ],
+          [
+            "Generation",
+            "Floor(log2(8)) + 1",
+            "4"
+          ]
+        ]
+      },
+      "howToTitle": "How to use Ahnentafel numbers in a research log",
+      "steps": [
+        "Start with the focus person or the person whose ancestor line you are numbering. The focus person is 1.",
+        "Enter how many generations back you want to go along a direct line.",
+        "Choose father or mother for the branch; the same branch is applied at each step so the result is a direct ancestor path.",
+        "Read the ancestor number and the father and mother numbers for the next generation.",
+        "Record the numbers beside the names in your genealogy software or research log so cited sources can be matched to the right person."
+      ],
+      "notes": [
+        {
+          "heading": "Why Ahnentafel numbers are useful",
+          "body": "Names repeat in families, and two people can have the same birth year. An Ahnentafel number identifies an ancestor by position in the tree, so a source attached to number 12 cannot be confused with a source for number 13. It is especially useful when comparing two GEDCOM files and checking whether a merge kept the right ancestor in the right slot."
+        },
+        {
+          "heading": "The path matters more than the number",
+          "body": "The calculator applies the father or mother branch at every step for a direct line. Real research often follows a mixed path, such as father then mother then father. Note the full path in your log, not only the final number, so another researcher can reproduce it."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is an Ahnentafel number?",
+          "a": "It is a number assigned to a direct ancestor in a binary tree. The focus person is 1, father is 2, mother is 3, paternal grandfather is 4, and so on. Each generation doubles the number."
+        },
+        {
+          "q": "Why is the mother's number always odd?",
+          "a": "Fathers take even numbers (2n) and mothers take the next odd number (2n + 1). Every even number descends from a father and every odd number after 1 from a mother."
+        },
+        {
+          "q": "Can I use this for a mixed paternal and maternal path?",
+          "a": "The calculator follows one branch type for the selected number of generations. For a mixed path, run the steps one generation at a time or record the sequence of father and mother choices alongside the final number."
+        }
+      ],
+      "calc": {
+        "title": "Ahnentafel Ancestor Number Calculator",
+        "subtitle": "Focus person, generations back and branch to ancestor and parent numbers.",
+        "kicker": "Ahnentafel number",
+        "note": "The same branch applies at each step for a direct line. Record the full father/mother path in your research log.",
+        "presets": [
+          {
+            "key": "paternal-root",
+            "label": "3 generations paternal from root",
+            "values": {
+              "focusNumber": 1,
+              "generationsBack": 3,
+              "branch": "father"
+            }
+          },
+          {
+            "key": "maternal-line",
+            "label": "2 generations maternal from #12",
+            "values": {
+              "focusNumber": 12,
+              "generationsBack": 2,
+              "branch": "mother"
+            }
+          },
+          {
+            "key": "one-step",
+            "label": "Parents of focus person",
+            "values": {
+              "focusNumber": 1,
+              "generationsBack": 1,
+              "branch": "father"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "focusNumber",
+            "label": "Focus Ahnentafel number",
+            "type": "number",
+            "default": 1,
+            "min": 1,
+            "max": 4096,
+            "step": 1,
+            "hint": "The person you are starting from; the root is 1"
+          },
+          {
+            "key": "generationsBack",
+            "label": "Generations back",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "key": "branch",
+            "label": "Branch at each step",
+            "type": "select",
+            "default": "father",
+            "options": [
+              {
+                "value": "father",
+                "label": "Father line (×2)"
+              },
+              {
+                "value": "mother",
+                "label": "Mother line (×2 + 1)"
+              }
+            ]
+          }
+        ],
+        "compute": "var n=Math.max(1,Math.round(Number(v.focusNumber)));var focusNumber=n;var focusGeneration=Math.floor(Math.log(n)/Math.LN2)+1;var steps=Math.max(0,Math.round(Number(v.generationsBack)));for(var i=0;i<steps;i++){n=n*2+(v.branch==='mother'?1:0);}var generation=Math.floor(Math.log(n)/Math.LN2)+1;return {ancestorNumber:n,fatherNumber:n*2,motherNumber:n*2+1,generation:generation,focusNumber:focusNumber,focusGeneration:focusGeneration,generationsBack:steps,childNumber:Math.floor(n/2)};",
+        "results": [
+          {
+            "key": "ancestorNumber",
+            "label": "Ancestor number",
+            "format": "integer",
+            "sub": "After the selected generations"
+          },
+          {
+            "key": "fatherNumber",
+            "label": "Their father",
+            "format": "integer",
+            "sub": "Ancestor number × 2"
+          },
+          {
+            "key": "motherNumber",
+            "label": "Their mother",
+            "format": "integer",
+            "sub": "Ancestor number × 2 + 1"
+          },
+          {
+            "key": "generation",
+            "label": "Generation",
+            "format": "integer",
+            "sub": "Root is generation 1"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "focusNumber",
+            "label": "Focus number",
+            "format": "integer"
+          },
+          {
+            "key": "focusGeneration",
+            "label": "Focus generation",
+            "format": "integer"
+          },
+          {
+            "key": "generationsBack",
+            "label": "Generations back",
+            "format": "integer"
+          },
+          {
+            "key": "ancestorNumber",
+            "label": "Ancestor number",
+            "format": "integer"
+          },
+          {
+            "key": "generation",
+            "label": "Ancestor generation",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.generationsBack === 0",
+            "level": "info",
+            "text": "Zero generations back returns the focus person. Increase the step count to reach an ancestor."
+          },
+          {
+            "when": "m.generation > 7",
+            "level": "info",
+            "text": "This ancestor is deep in the tree. Record the full branch path and the source for each link, not only the final number."
+          },
+          {
+            "when": "v.branch === 'mother'",
+            "level": "info",
+            "text": "The mother branch returns odd numbers after the first step. Check the full path if your ancestor line switches between father and mother."
+          },
+          {
+            "when": "m.ancestorNumber > 0",
+            "level": "ok",
+            "text": "Write the number beside the ancestor's name and keep the branch sequence in your research notes."
+          }
+        ],
+        "copy": {
+          "title": "LINEAGEDIFF — AHNENTAFEL NUMBER",
+          "lines": [
+            "Focus: #{focusNumber} (generation {focusGeneration}) · {generationsBack} generations back on the {branch} line",
+            "Ancestor number: {ancestorNumber} · generation {generation}",
+            "Their father: #{fatherNumber} · their mother: #{motherNumber}",
+            "Child of this ancestor: #{childNumber}"
+          ],
+          "footer": "Record the full father/mother branch sequence so another researcher can reproduce the path."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "gedcom comparison tool",
+    "compare two gedcom files before merge",
+    "genealogy duplicate person checker",
+    "census birth year consistency calculator",
+    "cousin degree and removal calculator",
+    "ahnentafel number calculator",
+    "gedcom merge audit template",
+    "genealogy research log spreadsheet",
+    "read only gedcom diff",
+    "ancestor birthday census checker",
+    "family tree merge checklist",
+    "gedcom file comparison report",
+    "pre merge duplicate risk scorer",
+    "genealogy census age calculator",
+    "ahnentafel ancestor numbering chart"
+  ],
+  "guides": [
+    "gedcom-two-file-comparison-audit",
+    "census-birth-year-genealogy-check"
+  ]
+}
